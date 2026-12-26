@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+
+# Автоматически создаваемые результаты
+block10_lesson08_shop_output/
+block10_lesson09_shop_output/
